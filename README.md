@@ -6,18 +6,13 @@ Vorher habe ich zwölf Jahre im Malerhandwerk gearbeitet, zeitweise selbstständ
 
 ### Websites
 
-Sechs von 35 Musterseiten. Jede ist für eine Branche entworfen und hat ihr eigenes Aussehen. Die Betriebe sind erfunden, die Seiten sind online.
+Drei von 35 Musterseiten. Jede ist für eine Branche entworfen und hat ihr eigenes Aussehen. Die Betriebe sind erfunden, diese drei Seiten sind online.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://mw-itservices.de/muster/elektro/"><img src="bilder/web-elektro.jpg" alt="Musterseite Elektriker"></a><br><b>Elektriker</b><br><a href="https://mw-itservices.de/muster/elektro/">Live ansehen</a></td>
-<td width="33%" valign="top"><a href="https://mw-itservices.de/muster/kunstatelier/"><img src="bilder/web-kunstatelier.jpg" alt="Musterseite Künstler-Portfolio"></a><br><b>Künstler-Portfolio</b><br><a href="https://mw-itservices.de/muster/kunstatelier/">Live ansehen</a></td>
-<td width="33%" valign="top"><a href="https://mw-itservices.de/muster/autohaus/"><img src="bilder/web-autohaus.jpg" alt="Musterseite Autohaus mit Werkstatt"></a><br><b>Autohaus mit Werkstatt</b><br><a href="https://mw-itservices.de/muster/autohaus/">Live ansehen</a></td>
-</tr>
-<tr>
-<td width="33%" valign="top"><a href="https://mw-itservices.de/muster/immobilien/"><img src="bilder/web-immobilien.jpg" alt="Musterseite Immobilienmakler"></a><br><b>Immobilienmakler</b><br><a href="https://mw-itservices.de/muster/immobilien/">Live ansehen</a></td>
-<td width="33%" valign="top"><a href="https://mw-itservices.de/muster/maler/"><img src="bilder/web-maler.jpg" alt="Musterseite Malerbetrieb"></a><br><b>Malerbetrieb</b><br><a href="https://mw-itservices.de/muster/maler/">Live ansehen</a></td>
-<td width="33%" valign="top"><a href="https://mw-itservices.de/muster/dashboard/"><img src="bilder/web-dashboard.jpg" alt="Musterseite Smart-Home-App"></a><br><b>Smart-Home-App</b><br><a href="https://mw-itservices.de/muster/dashboard/">Live ansehen</a></td>
+<td width="33%" valign="top"><a href="https://mw-itservices.de/muster/dachdecker/"><img src="https://raw.githubusercontent.com/Michael-Weichenberger/musterseiten/main/vorschau/dachdecker.jpg" alt="Musterseite Dachdecker &amp; Zimmerei"></a><br><b>Dachdecker &amp; Zimmerei</b><br><a href="https://mw-itservices.de/muster/dachdecker/">Live ansehen</a></td>
+<td width="33%" valign="top"><a href="https://mw-itservices.de/muster/gebaeudereinigung/"><img src="https://raw.githubusercontent.com/Michael-Weichenberger/musterseiten/main/vorschau/gebaeudereinigung.jpg" alt="Musterseite Gebäudereinigung"></a><br><b>Gebäudereinigung</b><br><a href="https://mw-itservices.de/muster/gebaeudereinigung/">Live ansehen</a></td>
+<td width="33%" valign="top"><a href="https://mw-itservices.de/muster/maler/"><img src="https://raw.githubusercontent.com/Michael-Weichenberger/musterseiten/main/vorschau/maler.jpg" alt="Musterseite Malerbetrieb"></a><br><b>Malerbetrieb</b><br><a href="https://mw-itservices.de/muster/maler/">Live ansehen</a></td>
 </tr>
 </table>
 
